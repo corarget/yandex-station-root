@@ -87,3 +87,10 @@ user instructions take precedence over repository and skill guidance.
   tool or established convention requires another name.
 - Write plainly and lead with the point, avoiding stock recaps, contrastive filler, and commentary
   about the writing itself.
+
+## Local verification
+
+- Run `make test` for Python changes and `make lint` for formatting and lint checks.
+- For changes to firmware offers or persistence, verify the affected case in
+  `test_firmware_offer.py` or `test_persistence.py` with local fixtures. Report device behavior
+  separately if it was not tested on hardware.
